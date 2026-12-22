@@ -4,6 +4,11 @@
 
 <h2 align="center">Namaste 🙏 I'm Keshav Jadam</h2>
 
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=keshavja29&amp;label=Profile%20views&amp;color=0e75b6&amp;style=flat" alt="Profile views counter" />
+  <img src="https://img.shields.io/github/followers/keshavja29?label=Followers&amp;style=social" alt="GitHub followers" />
+</p>
+
 💡 I am pursuing MCA in AI and Data Science at Poornima University. I completed my BCA from Vivekananda Global University. I like building websites, working with data, and learning new things in technology.
 
 ### 🌙 About Me
